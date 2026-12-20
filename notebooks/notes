@@ -1,0 +1,8 @@
+value.counts() just counts the number of indepdent occurences of something
+    using head(10) in this project's case is asking for the top 10
+
+finding the earliest and latest dates in the requested date time column
+
+
+Different Pandas Functions Used:
+df.info() ---> displays the type of each function 
