@@ -6,3 +6,12 @@ finding the earliest and latest dates in the requested date time column
 
 Different Pandas Functions Used:
 df.info() ---> displays the type of each function 
+
+
+There are like 3660 requests that have not yet been closed - so the model is only going to be trained on the currently open data
+
+Median 0 vs. mean 27: more than half of requests close within about a day (the display is rounded), but a long tail of very slow ones drags the average up to 27 days. A mean of 27 is misleading here, because the typical request is nowhere near 27 days.
+
+About 3.7% of the sample is still open.
+The median is about 0 days and the mean is 27, so the data is heavily skewed.
+Next decision: filter out instant-close request types and focus on service types with meaningful durations.
